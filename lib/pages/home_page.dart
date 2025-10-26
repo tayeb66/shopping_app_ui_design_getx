@@ -31,7 +31,7 @@ class HomePage extends GetView<HomePageController> {
                     decoration: InputDecoration(
                       filled: true,
                       fillColor: Colors.white,
-                      hintText: "Search here...",
+                      hintText: "Search here......",
                       contentPadding: EdgeInsets.only(left: 10.0),
                       suffixIcon: Icon(Icons.camera_alt,color: Colors.black,),
                       border: OutlineInputBorder(
